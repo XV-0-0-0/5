@@ -18,6 +18,7 @@ public class Main {
                 min = tab[i];
             }
         }
+
         printArray(tab);
         System.out.println("Max = " + max);
         System.out.println("Min = " + min);
